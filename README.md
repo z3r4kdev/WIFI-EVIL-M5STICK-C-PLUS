@@ -16,7 +16,7 @@ _Built for Wi-Fi security awareness, live demos, and research._
   <img src="https://img.shields.io/badge/Purpose-Educational-2ea44f?style=for-the-badge" alt="Purpose: Educational">
 </p>
 
-**Author:** [@raphntc](https://github.com/raphntc/) &nbsp;·&nbsp; **License:** [MIT](LICENSE)
+**Author:** [@z3r4kdev](https://github.com/z3r4kdev/) &nbsp;·&nbsp; **License:** [MIT](LICENSE)
 
 </div>
 
@@ -136,7 +136,7 @@ O painel do operador (`/admin`) é protegido por login. As **credenciais padrão
 
 <div align="center">
 
-<img src="https://github.com/raphntc/Portal-Evil-HUEBR/assets/112436208/a3369115-f965-43ab-a334-99518f61ab5e" alt="Portal Evil HUEBR running on an M5StickC Plus" width="440">
+<img src="https://github.com/z3r4kdev/Portal-Evil-M5STICK-C-PLUS/assets/112436208/a3369115-f965-43ab-a334-99518f61ab5e" alt="Portal Evil HUEBR running on an M5StickC Plus" width="440">
 
 <sub><i>Portal Evil HUEBR running on the M5StickC Plus</i></sub>
 
@@ -325,7 +325,7 @@ The laughing skull is drawn with vector primitives (not a bitmap), so it stays c
 
 Based on work by:
 
-- [raphntc](https://github.com/raphntc) — M5StickC Plus port and further improvements
+- [z3r4kdev](https://github.com/z3r4kdev) — M5StickC Plus port and further improvements
 
 ---
 
